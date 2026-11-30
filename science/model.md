@@ -50,7 +50,7 @@ A_{ij}=\mathrm{Im}\sum_{\ell=1}^{m}
 \qquad\text{(4)}
 ```
 
-Integration by parts and closure make $`A`$ real symmetric. Thus the coefficient of $`Z_iZ_j`$ for $`i<j`$ is **$`2A_{ij}`$**. Diagonal entries contribute the global phase $`\mathrm{tr}A`$. This factor of two is used throughout the proofs and the verification code.
+Integration by parts and closure make $`A`$ real symmetric. Thus the coefficient of $`Z_iZ_j`$ for $`i\lt j`$ is **$`2A_{ij}`$**. Diagonal entries contribute the global phase $`\mathrm{tr}A`$. This factor of two is used throughout the proofs and the verification code.
 
 Equation (4) follows either from the Weyl displacement composition law or the terminating Magnus expansion: the commutator of two Hamiltonians is a quadratic polynomial in the mutually commuting $`Z_j`$, and all higher nested commutators vanish. The [spectral account](spectral_cost.md) treats the $`L^2`$ control class and the associated convergent Fourier expansions explicitly.
 
