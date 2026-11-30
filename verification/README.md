@@ -11,7 +11,7 @@ python -m pip install -r verification/requirements.txt
 python verification/run_all.py
 ```
 
-The commands above are relative to the repository root. The runner also works from another directory. A normal run checks the lossless gates, resource bounds, spectral frontier and damped channel, compares [expected_results.json](expected_results.json) and [expected_supplemental.json](expected_supplemental.json), and regenerates [the resource figure](../science/figures/resource_frontiers.svg). It prints numerical residuals for inspection. Use `--no-figure` to execute every mathematical check without rewriting the SVG.
+The commands above are relative to the repository root. The runner also works from another directory. A normal run checks the lossless gates, resource bounds, spectral frontier, damped channel and smooth noisy matching, compares [expected_results.json](expected_results.json) and [expected_supplemental.json](expected_supplemental.json), and regenerates [the resource figure](../science/figures/resource_frontiers.svg). It prints numerical residuals for inspection. Use `--no-figure` to execute every mathematical check without rewriting the SVG.
 
 The checks share one Fourier-control engine. The gate cases are recorded in `expected_results.json`; the resource, loss and frontier cases are in `expected_supplemental.json`. The table below states each calculation's domain and purpose.
 
@@ -38,6 +38,7 @@ There is no network access after dependency installation. Random coefficients us
 | Stronger fixed-error estimates | 36 odd-lift perturbation cases; 1,024 scalar comparisons through $`K=256`$ | Check the weighted singular-value perturbation bound for Frobenius-small cross-block errors and the positive uniform combination on both sides of the proof's convenient $`K=30`$ split. These algebraic perturbations are not asserted to arise from whole-layer errors of the same radius. |
 | General phase/exposure frontier | Real $`8\times8`$ matrix with positive, negative, and zero eigenvalues; six combinations of mode count, damping, and exposure price | Integrate the attaining trajectories and independently diagonalize a finite-difference area operator on grids of 120 and 240 interior points. |
 | Vacuum-loss channel | Two qubits; 12 oscillator levels; 16 coherences | Integrate the Lindblad equation directly and compare every channel multiplier with the coherent-output formula. The nonzero imaginary trajectory Gram matrix produces a detectable phase; dropping it fails this example. |
+| Smooth noisy matching | 192 schedules, six small Schur channels | Verify closed paths and forces, exact target area, disjoint bath overlap per pair, peak force and fixed Fourier-envelope bandwidth. Compare the analytic complete-layer error with a constrained quadratic optimization and a direct output trace distance. |
 | Physical resource examples | Four damped matching examples; three lossless duration brackets; three fixed-matrix frontier curves | Check compensated peak force and frontier monotonicity; regenerate the figure and compare the rounded model table. The stated noisy duration converse is $`gT\ge7.7915984`$ for $`K=256`$, $`\epsilon=0.01`$, $`\kappa/g=0.001`$. |
 
 The Boolean checks also include the exact boundary example

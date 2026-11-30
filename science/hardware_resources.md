@@ -249,7 +249,7 @@ Under the individual cap $`P\le2Kg^2`$ this becomes
 \qquad\text{(H14)}
 ```
 
-At fixed small whole-layer error this grows linearly in $`K`$, independently of the number of modes. For small $`\epsilon`$ and large $`K`$, its leading expression is $`gT\gtrsim(\pi^2/32)(\kappa/g)K/\epsilon`$. It is a necessary condition to combine with the finite-mode bound, not a construction attaining the full noisy target. The environment receives a record of the conditional paths; adding modes does not by itself remove that record. This global worst-case error is not a local stochastic error parameter or a fault-tolerance threshold.
+At fixed small whole-layer error this grows linearly in $`K`$, independently of the number of modes. For small $`\epsilon`$ and large $`K`$, its leading expression is $`gT\gtrsim(\pi^2/32)(\kappa/g)K/\epsilon`$. The [smooth noisy matching](noisy_matching.md) attains its scaling jointly with the finite-mode term. The environment receives a record of the conditional paths; adding modes does not by itself remove that record. This global worst-case error is not a local stochastic error parameter or a fault-tolerance threshold.
 
 ## 9. Duration brackets and the exposure frontier
 
@@ -295,7 +295,7 @@ The denominator condition holds for these parameters. The limiting harmonic satu
 
 The last column is $`(1-e^{-2\kappa X})/2`$, a lower bound for these controls rather than their exact diamond distance. Every row fails a 1% global half-diamond target. The architecture-wide converse (H14) gives $`gT\ge7.7916`$ for that target at every $`m`$. In particular, the last two short durations cannot meet the target through any other closed waveform at the same individual cap. The first row being slower than that necessary bound does not certify its accuracy; its explicit exposure rules it out.
 
-More modes improve ideal parallelism, while a low-error design must also pay to reduce exposure. The [exact fixed-matrix frontier](loss_and_frontier.md) gives its integrated-force price. Jointly optimizing a pointwise cap and the full channel is a further control problem. The [same script](../verification/resource_examples.py) reproduces this table.
+More modes improve ideal parallelism, while a low-error design must also pay to reduce exposure. The [exact fixed-matrix frontier](loss_and_frontier.md) gives its integrated-force price. The circular controls in this table compare the cost of a particular family. The [three-tone schedule](noisy_matching.md) instead certifies a whole-layer target under the pointwise cap and gives a bandwidth floor from exposure. The [same script](../verification/resource_examples.py) reproduces this table.
 
 ## 11. Preparation, occupation, and data memory
 

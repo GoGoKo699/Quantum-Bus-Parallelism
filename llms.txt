@@ -1,12 +1,12 @@
 # Quantum Bus Parallelism
 
-> Resource laws for independent geometric entangling gates through a shared harmonic bus: phase-equivalence-invariant force/time bounds, attaining pulses, and a vacuum-loss drive–exposure frontier.
+> Resource laws for independent geometric entangling gates through a shared harmonic bus: phase-equivalence-invariant force/time bounds, attaining pulses, and optimal duration scaling for vacuum-loss matching layers.
 
 ## Reading routes
 
 - **Overview:** [README](README.md) → [scientific route](science/README.md).
 - **Lossless theorem:** [model](science/model.md) → [spectral cost](science/spectral_cost.md) → [gate-layer bounds](science/gate_layer_bounds.md) → [matching construction](science/matching_construction.md).
-- **Loss and architecture:** [vacuum channel and fixed-matrix frontier](science/loss_and_frontier.md) → [hardware resources](science/hardware_resources.md).
+- **Loss and architecture:** [vacuum channel and fixed-matrix frontier](science/loss_and_frontier.md) → [optimal noisy duration and bandwidth](science/noisy_matching.md) → [hardware resources](science/hardware_resources.md).
 - **Study:** [Häffner–Roos–Blatt bridge](learning/HAEFFNER_BRIDGE.md) → [30-milestone map](learning/MILESTONES.md) → each milestone's scientific pointers. The sole educational anchor is Häffner, Roos and Blatt (2008); it supplies physical foundations, while the project pages own the resource proofs.
 - **Reproduction:** [verification guide](verification/README.md) → `python3 verification/run_all.py`. The command runs the [lossless gate checks](verification/verify_bus.py) together with the resource, frontier and channel checks.
 
@@ -20,6 +20,7 @@
 | What are the exact pulses, bandwidth/excursion costs and harmonic-capacity boundary? | [Matching construction](science/matching_construction.md) |
 | Why must the imaginary bath Gram phase be retained, and what is the loss floor relative to any unitary? | [Vacuum loss](science/loss_and_frontier.md) |
 | What does the exact paid-force/exposure frontier optimize? | [Fixed-matrix frontier](science/loss_and_frontier.md#5-paid-damping-and-the-complete-fixed-a-exposure-frontier) |
+| What is the optimal noisy-layer duration and the necessary Fourier-envelope bandwidth? | [Noisy matching](science/noisy_matching.md) |
 | How do force caps, participation patterns, occupation and memory affect implementation? | [Hardware resources](science/hardware_resources.md) |
 | What is inherited and what is the scope of the contribution? | [Related work](references/related_work.md) and [bibliography](references/references.bib) |
 
@@ -31,6 +32,6 @@ The lossless theorem uses half-diamond error for the entire unitary layer, fixed
 
 The force cap sums squared couplings across modes separately for each qubit. Effective-force fluence is not energy in joules. Attainment assumes independent complex controls, growing modulation bandwidth where required, and excursions compatible with the ideal harmonic model. Hardware restrictions within that model inherit the lower bound; they need a separate attainment check.
 
-Vacuum Markov loss uses the actual closed damped trajectory D, with paid force u=dot(D)+kappa D/2. Paid fluence is derivative action plus kappa^2 X/4. Retain both real and imaginary parts of the trajectory Gram matrix. X is integrated basis-averaged displacement occupation, distinct from maximum-branch occupation and full gate error. The exact frontier fixes A, time and mode count; it imposes no pointwise force cap and does not solve noisy gate synthesis over all phase representatives.
+Vacuum Markov loss uses the actual closed damped trajectory D, with paid force u=dot(D)+kappa D/2. Paid fluence is derivative action plus kappa^2 X/4. Retain both real and imaginary parts of the trajectory Gram matrix. X is integrated basis-averaged displacement occupation, distinct from maximum-branch occupation and full gate error. The exact scalar frontier fixes A, time and mode count and prices integrated fluence. The noisy matching theorem instead bounds optimal duration at a pointwise force cap and 0 < epsilon <= 1/4. Its Fourier bandwidth refers to in-interval paid force tones.
 
 The primitive interaction has a fixed commuting spin axis. Noncommuting intermediate control, direct qubit interactions, nonlinear buses, active squeezing and extra coherent resources need their own models. Preserve exact assumptions and attribution when editing summaries; finite calculations support their stated cases while analytical proofs establish universal claims. [Provenance](references/PROVENANCE.md) supplies durable historical sources.

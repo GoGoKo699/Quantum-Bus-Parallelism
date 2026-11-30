@@ -17,7 +17,16 @@ The corresponding minimum force-fluence action is
 =\Theta_\epsilon(K+K^2/m).
 ```
 
-These statements hold for every fixed whole-layer **half-diamond error** $`0\le\epsilon<1/\sqrt2`$, while requiring exact spin–bus disentanglement. The lower bound permits final local $`Z`$ corrections and every equivalent phase wrap. An explicit zero-error construction attains the scaling in the independently controlled force model. With vacuum Markov loss, the account derives the full damped channel, necessary bounds on noisy gate accuracy, and the exact drive–exposure frontier for a specified phase matrix.
+These statements hold for every fixed whole-layer **half-diamond error** $`0\le\epsilon<1/\sqrt2`$, while requiring exact spin–bus disentanglement. The lower bound permits final local $`Z`$ corrections and every equivalent phase wrap. An explicit zero-error construction attains the scaling in the independently controlled force model. With vacuum Markov loss at common number-decay rate $`\kappa`$, the optimal time for $`0<\epsilon\le1/4`$ is
+
+```math
+T_\epsilon=\Theta\!\left(\max\left\{
+\frac{\sqrt{1+K/m}}{g},\
+\frac{\kappa K}{g^2\epsilon}
+\right\}\right).
+```
+
+The second term is a limit on the entire layer. Smooth three-tone pulses attain the scaling by returning the oscillators to vacuum and making the emitted records of distinct pairs orthogonal. The same construction quantifies the Fourier-envelope bandwidth needed to reduce loss and the additional time it pays at a finite bandwidth.
 
 | Mode budget at fixed force per qubit | Independent-pair layer duration |
 |---|---|
@@ -37,6 +46,7 @@ The [scientific route](science/README.md) connects the common model, spectral me
 | What is the exact prescribed-matrix cost, and why does an independent gate layer retain its cost under phase wrapping and fixed error? | [Spectral cost](science/spectral_cost.md) and [gate-layer bounds](science/gate_layer_bounds.md) |
 | Which pulses attain the bound, and what happens with finitely many harmonics? | [Matching construction](science/matching_construction.md) |
 | What channel does a closed damped trajectory implement, and what is the exact drive–exposure frontier? | [Vacuum loss and frontier](science/loss_and_frontier.md) |
+| How much time and bandwidth does a complete noisy layer need? | [Noisy matching](science/noisy_matching.md) |
 | How are mode count, drive, bandwidth, occupation and memory charged? | [Hardware resources](science/hardware_resources.md) |
 
 The [related-work account](references/related_work.md) and [bibliography](references/references.bib) identify inherited control methods, geometric-gate constructions and dissipative ingredients. The [LLM reading guide](llms.txt) maps reading goals to authoritative pages. Historical sources and restoration records are in [project provenance](references/PROVENANCE.md).
@@ -58,13 +68,13 @@ python3 -m pip install -r verification/requirements.txt
 python3 verification/run_all.py
 ```
 
-The deterministic checks cover Fourier constructions, phase-wrap robustness, general spectral controls, the damped channel and drive–exposure examples. The [verification guide](verification/README.md) describes the committed reference output and the scope of each check. Universal and asymptotic claims are established by the analytical proofs.
+The deterministic checks cover Fourier constructions, phase-wrap robustness, general spectral controls, the damped channel, smooth noisy matching pulses and drive–exposure examples. The [verification guide](verification/README.md) describes the committed reference output and the scope of each check. Universal and asymptotic claims are established by the analytical proofs.
 
 ## Physical scope
 
 The number $`m`$ counts dynamical oscillator modes, not drive channels or waveform tones. The force budget is the squared norm summed over modes for each qubit. It is an effective Hamiltonian resource, with a device-dependent conversion to actuator amplitude or physical energy.
 
-The upper construction requires independent complex forces, adequate modulation bandwidth, and oscillator excursions compatible with the harmonic approximation. Restricted hardware inherits the lower bound when it fits the model; it need not attain the upper bound. The lossless result concerns commuting conditional-force gates with exact bus disentanglement for any initial oscillator state. The loss analysis assumes vacuum initial modes and fields, common-rate Markov damping, and compensated trajectories that close exactly. Its resource frontier fixes a full phase matrix and optimizes paid force fluence versus exposure; it does not optimize full noisy-gate error. Other interaction mechanisms and intermediate noncommuting spin control require separate resource analysis.
+The upper construction requires independent complex forces, adequate modulation bandwidth, and oscillator excursions compatible with the harmonic approximation. Restricted hardware inherits the lower bound when it fits the model; it need not attain the upper bound. The lossless result concerns commuting conditional-force gates with exact bus disentanglement for any initial oscillator state. The loss analysis assumes vacuum initial modes and fields, common-rate Markov damping, and compensated trajectories that close exactly. The duration law uses a pointwise force cap and complete channel error. The separate fixed-matrix frontier optimizes paid force fluence versus exposure at a chosen duration. Other interaction mechanisms and intermediate noncommuting spin control require separate resource analysis.
 
 Spectral area inequalities and parallel-gate constructions have substantial precedents. The [attribution account](references/related_work.md) identifies the inherited ingredients and places the robust, gate-equivalence-invariant converse within that literature.
 
