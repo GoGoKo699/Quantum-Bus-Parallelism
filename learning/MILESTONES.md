@@ -355,13 +355,13 @@ For the vacuum-loss continuation, interpret $`X`$ as integrated mean occupation 
 
 **Understanding target:** Connect physical actuator amplitudes, participation factors, rotating-frame conventions, and the total per-qubit force norm. Explain why a lower bound survives further actuator restrictions, while attaining the ideal upper bound requires the stated quadratures, bandwidth, and mode access; identify when growing normal-mode count changes the scaling regime.
 
-Under the specified vacuum-loss model, distinguish a necessary global loss-duration constraint from an achievable pulse with a checked peak-force cap. Identify preparation, occupation, and data-memory costs that require additional device assumptions.
+Under the specified vacuum-loss model, explain how orthogonal three-tone paths close the bus and attain the global duration bound at a checked peak force. Compute the available Fourier-envelope bandwidth required by the resulting duration, and distinguish it from the spectrum of a time-limited drive. Identify preparation, occupation, and data-memory costs that require additional device assumptions.
 
 **Dependencies and story role:** Combines M03, M04, M09, and M24–M27 into a consistent device-level interpretation.
 
 **Conceptual connection:** A permissive control model supports a general converse; hardware calibration determines the variables and the attainability of its upper construction.
 
-**Source pointers:** Anchor [§2.2][hrb22] and [§2.6.1][hrb261]; project [hardware resources §§1–2](../science/hardware_resources.md#1-converting-a-laboratory-coupling-to-the-force-norm), [§5, parameterized resonator example](../science/hardware_resources.md#5-a-parameterized-single-resonator-example), [§6, changes of frame](../science/hardware_resources.md#6-changes-of-frame-and-resources-outside-the-model), [§8, global loss-duration constraint](../science/hardware_resources.md#8-a-global-accuracy-constraint-from-vacuum-loss), [§10, damped pulse with a peak-force cap](../science/hardware_resources.md#10-a-damped-matching-with-an-actual-peak-force-cap), and [§11, preparation and memory](../science/hardware_resources.md#11-preparation-occupation-and-data-memory); [bridge](HAEFFNER_BRIDGE.md).
+**Source pointers:** Anchor [§2.2][hrb22] and [§2.6.1][hrb261]; project [hardware resources §§1–2](../science/hardware_resources.md#1-converting-a-laboratory-coupling-to-the-force-norm), [§5, parameterized resonator example](../science/hardware_resources.md#5-a-parameterized-single-resonator-example), [§6, changes of frame](../science/hardware_resources.md#6-changes-of-frame-and-resources-outside-the-model), [§8, global loss-duration constraint](../science/hardware_resources.md#8-a-global-accuracy-constraint-from-vacuum-loss), [§10, damped pulse with a peak-force cap](../science/hardware_resources.md#10-a-damped-matching-with-an-actual-peak-force-cap), [noisy matching §§2–3](../science/noisy_matching.md#2-a-smooth-closed-construction), and [§11, preparation and memory](../science/hardware_resources.md#11-preparation-occupation-and-data-memory); [bridge](HAEFFNER_BRIDGE.md).
 
 ### M29 — The contribution and the evidence supporting it
 
@@ -369,7 +369,7 @@ Under the specified vacuum-loss model, distinguish a necessary global loss-durat
 
 **Understanding target:** Distinguish established geometric gates, prior parallel constructions, and classical spectral-area optimization from the combined all-representative, fixed-error converse. Explain how finite calculations check normalization, waveform cancellation, and examples while the universal statements depend on the analytical proofs.
 
-Apply the same distinction to the established loss mechanism and the project's exact fixed-matrix force–exposure frontier. Separate checks of the full damped channel and frontier formulas from proof of a universal noisy-channel converse or optimization of gate error.
+Apply the same distinction to the established loss mechanism and the project's exact fixed-matrix force–exposure frontier. Separate numerical checks of the damped channel, frontier and smooth noisy matching from proofs of the universal converse, optimal duration order and construction's exact error formula.
 
 **Dependencies and story role:** Uses M12 and M15–M28. It places the complete result in its mathematical and physical context before the final synthesis.
 
@@ -383,13 +383,13 @@ Apply the same distinction to the established loss mechanism and the project's e
 
 **Understanding target:** Give a connected account from conditional geometric phases through spectral capacity, physical gate equivalence, and fixed-error robustness to the laws $`\mathcal A_\epsilon=\Theta_\epsilon(K+K^2/m)`$ and $`T_\epsilon=\Theta_\epsilon(\sqrt{1+K/m}/g)`$ for fixed $`0\le\epsilon<1/\sqrt2`$. Explain their assumptions, why collective connectivity alone does not determine independent-pair throughput, and how bandwidth, excitation, and device controls qualify the achievable construction.
 
-Keep these lossless scaling laws distinct from necessary bounds for the actual vacuum-loss channel, whose phase-extraction theorem uses $`\epsilon<1/(2\sqrt2)`$ and $`\delta=\arcsin(2\epsilon)`$. Connect the exact paid force–exposure frontier at fixed full $`A,T,m,\kappa`$ to the physical cost of reducing exposure, while explaining why it neither optimizes over all phase-equivalent gates nor gives an exact diamond-error frontier or a matching noisy upper bound.
+For the actual vacuum-loss channel, explain why the bath record enforces the additional duration term $`\kappa K/(g^2\epsilon)`$, and how the smooth pulse construction attains the joint law for $`0<\epsilon\le1/4`$. Relate the separate fixed-matrix force–exposure frontier to the physical cost of reducing exposure. Identify the bandwidth, preparation and memory conditions that matter when applying the scaling.
 
 **Dependencies and story role:** Integrates both phases, especially M12, M21, M24, and M26–M29. It closes the map with the scientific meaning of the whole argument and its stated domain.
 
 **Conceptual connection:** A familiar bus-mediated gate mechanism becomes a quantitative architecture comparison once physical equivalence, accuracy, and charged resources are treated together.
 
-**Source pointers:** [Häffner bridge](HAEFFNER_BRIDGE.md); project [model, exact statements and proof route](../science/model.md#exact-statements-and-proof-route), [gate-layer theorem](../science/gate_layer_bounds.md#1-statement-and-spectral-input), [matching construction](../science/matching_construction.md), [hardware scope](../science/hardware_resources.md#6-changes-of-frame-and-resources-outside-the-model), [direct vacuum-loss converse](../science/gate_layer_bounds.md#10-direct-converse-for-the-vacuum-lossy-channel), [exact fixed-matrix frontier](../science/loss_and_frontier.md#5-paid-damping-and-the-complete-fixed-a-exposure-frontier), and [hardware duration/frontier comparison](../science/hardware_resources.md#9-duration-brackets-and-the-exposure-frontier).
+**Source pointers:** [Häffner bridge](HAEFFNER_BRIDGE.md); project [model, exact statements and proof route](../science/model.md#exact-statements-and-proof-route), [gate-layer theorem](../science/gate_layer_bounds.md#1-statement-and-spectral-input), [matching construction](../science/matching_construction.md), [hardware scope](../science/hardware_resources.md#6-changes-of-frame-and-resources-outside-the-model), [direct vacuum-loss converse](../science/gate_layer_bounds.md#10-direct-converse-for-the-vacuum-lossy-channel), [matching noisy duration theorem](../science/noisy_matching.md), [exact fixed-matrix frontier](../science/loss_and_frontier.md#5-paid-damping-and-the-complete-fixed-a-exposure-frontier), and [hardware duration/frontier comparison](../science/hardware_resources.md#9-duration-brackets-and-the-exposure-frontier).
 
 [hrb22]: https://arxiv.org/pdf/0809.4368v1#page=8
 [hrb261]: https://arxiv.org/pdf/0809.4368v1#page=22

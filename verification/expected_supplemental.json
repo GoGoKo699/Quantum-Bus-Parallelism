@@ -163,5 +163,9 @@
       "table": "Damped, compensated circular pulses satisfying the individual force cap; error entries are rigorous lower bounds."
     }
   },
-  "scope": "Finite construction, convention, and formula checks; analytical proofs remain necessary."
+  "scope": "Finite construction, convention, and formula checks; analytical proofs remain necessary.",
+  "noisy_matching": {
+    "schedules": 192,
+    "channel_cases": 6
+  }
 }

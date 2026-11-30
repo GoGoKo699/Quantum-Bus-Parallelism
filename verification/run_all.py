@@ -11,6 +11,7 @@ import json
 from pathlib import Path
 
 import check_damped_channel
+import check_noisy_matching
 import check_resources
 import check_spectral_frontier
 import resource_examples
@@ -22,15 +23,17 @@ def supplemental_checks(regenerate_figure=True):
     frontier, second = check_spectral_frontier.run_checks()
     channel, third = check_damped_channel.run_checks()
     examples, fourth = resource_examples.run_checks(regenerate_figure)
+    matching, fifth = check_noisy_matching.run_checks()
     summary = {
         'schema_version': 1, 'status': 'pass',
         **resources,
         'spectral_frontier': frontier,
         'damped_channel': channel,
         'resource_examples': examples,
+        'noisy_matching': matching,
         'scope': 'Finite construction, convention, and formula checks; analytical proofs remain necessary.',
     }
-    return summary, {**first, **second, **third, **fourth}
+    return summary, {**first, **second, **third, **fourth, **fifth}
 
 
 def main():

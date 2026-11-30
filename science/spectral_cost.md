@@ -46,7 +46,7 @@ Integration by parts gives
 \qquad\text{(4)}
 ```
 
-so $`A`$ is real symmetric. In particular, the coefficient of $`Z_iZ_j`$ for $`i<j`$ is $`2A_{ij}`$, while $`\mathrm{tr}A`$ contributes only a global phase. The matrix $`A`$ and the action $`T\mathcal E`$ are dimensionless; $`\mathcal E`$ is the fluence of the effective Hamiltonian forces, with units of inverse time.
+so $`A`$ is real symmetric. In particular, the coefficient of $`Z_iZ_j`$ for $`i\lt j`$ is $`2A_{ij}`$, while $`\mathrm{tr}A`$ contributes only a global phase. The matrix $`A`$ and the action $`T\mathcal E`$ are dimensionless; $`\mathcal E`$ is the fluence of the effective Hamiltonian forces, with units of inverse time.
 
 For smooth controls, (3) follows directly from the Weyl displacement composition law. The same formula holds for (2): approximate the zero-mean $`L^2`$ forces by zero-mean Fourier polynomials. Their primitives converge uniformly, their phase integrals converge, and Weyl displacements are strongly continuous in their amplitudes. At closure the propagators are finite-dimensional spin unitaries tensored with the bus identity, so their endpoint convergence is also in operator norm. This gives an extension to the stated control class without relying on a formal manipulation of unbounded oscillator operators.
 
@@ -481,7 +481,7 @@ To prove it, apply Dirichlet Poincaré to $`B(t)=D(t)e^{-i\omega St}`$. Direct d
 \ge\frac{\pi^2}{T^2}X.
 ```
 
-Optimize over real $`\omega`$ to obtain (43). When the positive and negative ranks are each at most $`2m`$, equality is attainable. In a real eigenbasis of $`A`$, use columns proportional to $`\sin(\pi t/T)e^{i\operatorname{sign}(\lambda_j)\omega t}`$, with coefficient vectors real-orthogonal within each sign and scaled to the required area. The opposite-sign cross areas vanish by integration of a boundary derivative. Higher ranks require further temporal directions, as quantified by Theorem 1 and the [priced area spectrum](loss_and_frontier.md#3-spectrum-of-the-closed-loop-area-operator).
+Optimize over real $`\omega`$ to obtain (43). When the positive and negative ranks are each at most $`2m`$, equality is attainable. In a real eigenbasis of $`A`$, use columns proportional to $`\sin(\pi t/T)e^{i\mathrm{sign}(\lambda_j)\omega t}`$, with coefficient vectors real-orthogonal within each sign and scaled to the required area. The opposite-sign cross areas vanish by integration of a boundary derivative. Higher ranks require further temporal directions, as quantified by Theorem 1 and the [priced area spectrum](loss_and_frontier.md#3-spectrum-of-the-closed-loop-area-operator).
 
 ### The finite-time term cannot be added as a matrix inequality
 

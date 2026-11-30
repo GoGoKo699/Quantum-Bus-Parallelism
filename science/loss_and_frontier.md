@@ -1,6 +1,6 @@
 # Vacuum loss and the exact force–exposure frontier
 
-For a fixed real symmetric geometric phase matrix $`A`$, a gate time $`T`$, and $`m`$ independently controlled displacement modes, this page derives an exact optimum for the paid quadratic force cost and its tradeoff with loss exposure. The optimum includes the force needed to close the trajectory in the presence of damping. It is an optimum in the two scalar resources $`(\mathcal E,X)`$; it is not an optimum in diamond error or a hardware-independent noise threshold.
+For a fixed real symmetric geometric phase matrix $`A`$, a gate time $`T`$, and $`m`$ independently controlled displacement modes, this page derives an exact optimum for the paid quadratic force cost and its tradeoff with loss exposure. The optimum includes the force needed to close the trajectory in the presence of damping. The [noisy matching theorem](noisy_matching.md) uses the channel of this page to prove the optimal duration order for a whole-layer error under a pointwise force cap. This page's frontier is an optimum in the two scalar resources $`(\mathcal E,X)`$; it is not an optimum in diamond error or a hardware-independent noise threshold.
 
 The lossless Hamiltonian, phase matrix, and force-fluence convention are fixed in the [model](model.md). This page adds common-rate vacuum Markov loss. Let $`D(t)\in\mathbb C^{m\times n}`$ collect the actual conditional displacement coefficients, with $`D_{\ell j}=\alpha_{j\ell}`$. The phase matrix remains $`A`$, the number of modes remains $`m`$, and the physical paid force fluence remains $`\mathcal E`$. Here $`n`$ is any number of qubits; a matching has $`n=2K`$. The matrix $`u=[u_{j\ell}]_{\ell,j}`$ uses mode-first indices on this page. The damped dynamics and exact closure are
 
@@ -91,7 +91,7 @@ as the probability of $`Z_i`$. Correlated errors are therefore not unavoidable i
 
 ### Environmental rank and physical mode count
 
-The real Gram matrix $`F`$ describes the real span of the output displacement records; $`\Gamma=F+iJ`$ describes their complex span. The [Gram inequality](spectral_cost.md#7-phase-exposure-and-trajectory-energy) implies $`\operatorname{rank}F\ge\operatorname{rank}A`$, while $`\operatorname{rank}F\le2\operatorname{rank}\Gamma`$. For one row $`D(t)=f(t)(1,1,i,i)`$ with a closed scalar path of nonzero area, $`\operatorname{rank}\Gamma=1`$ and $`\operatorname{rank}F=\operatorname{rank}A=2`$. Thus real record rank is not the count of complex jump operators or physical modes. One physical mode can emit many temporal directions; the area spectrum charges their cost.
+The real Gram matrix $`F`$ describes the real span of the output displacement records; $`\Gamma=F+iJ`$ describes their complex span. The [Gram inequality](spectral_cost.md#7-phase-exposure-and-trajectory-energy) implies $`\mathrm{rank}F\ge\mathrm{rank}A`$, while $`\mathrm{rank}F\le2\mathrm{rank}\Gamma`$. For one row $`D(t)=f(t)(1,1,i,i)`$ with a closed scalar path of nonzero area, $`\mathrm{rank}\Gamma=1`$ and $`\mathrm{rank}F=\mathrm{rank}A=2`$. Thus real record rank is not the count of complex jump operators or physical modes. One physical mode can emit many temporal directions; the area spectrum charges their cost.
 
 ### Relation to earlier dissipative geometric-gate analysis
 
