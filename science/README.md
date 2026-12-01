@@ -12,7 +12,8 @@ Throughout, $`K`$ is the number of disjoint pairs, $`m`$ the number of physical 
 4. [Matching construction](matching_construction.md) implements the target exactly, accounts for action, peak force, temporal frequencies and displacement, and establishes exact finite-harmonic capacity. Its low-rank approximation example explains why approximate capacity needs a charged resource. Section 7 accounts for compensated damping.
 5. [Loss and the force–exposure frontier](loss_and_frontier.md) derives the full emitted-field channel, including the imaginary environmental Gram phase, then solves the exposure-priced fixed-matrix problem through a complete area spectrum. The exact scalar frontier is distinct from a full gate-error optimum.
 6. [Noisy matching](noisy_matching.md) combines the direct converse with smooth closed pulses to establish the optimal duration order. It gives the construction's exact low-error diamond distance and a necessary Fourier-envelope bandwidth scale with a sufficient schedule.
-7. [Hardware resources](hardware_resources.md) translates force units and counts physical modes, controls, bandwidth and occupation. Its loss-duration bound, reproducible examples and memory model state additional paid resources.
+7. [Mode-dependent loss](mode_dependent_loss.md) sorts the costs of geometric phase directions in modes with different decay rates. It proves the matching duration order over arbitrary allowed pulses and identifies when additional lossy modes help.
+8. [Hardware resources](hardware_resources.md) translates force units and counts physical modes, controls, bandwidth and occupation. Its loss-duration bound, reproducible examples and memory model state additional paid resources.
 
 ## Claims and proof homes
 
@@ -26,7 +27,8 @@ Throughout, $`K`$ is the number of disjoint pairs, $`m`$ the number of physical 
 | Direct noisy congestion converse | Vacuum Markov loss, exact damped closure, $`\epsilon<1/(2\sqrt2)`$ | [Gate-layer bounds, Section 10](gate_layer_bounds.md#10-direct-converse-for-the-vacuum-lossy-channel) |
 | Exact paid force–exposure frontier | Fixed full $`A,T,m,\kappa`$; no pointwise force cap | [Loss/frontier, L13–L22](loss_and_frontier.md#3-spectrum-of-the-closed-loop-area-operator) |
 | $`T_\epsilon=\Theta(\max\{\sqrt{1+K/m}/g,\kappa K/(g^2\epsilon)\})`$ | Exact damped closure, vacuum Markov loss and pointwise per-qubit force cap, $`0<\epsilon\le1/4`$ | [Noisy matching, Sections 1–2](noisy_matching.md) |
-| Finite Fourier-envelope bandwidth floor and sufficient schedule | Same assumptions with a bound on in-interval paid force tones | [Noisy matching, Section 3](noisy_matching.md#3-finite-fourier-envelope-bandwidth) |
+| $`T_\epsilon=\Theta(\min_q\max\{\sqrt{1+K/q}/g,\kappa_{(q)}K/(g^2\epsilon)\})`$ | Exact damped closure, independent mode-specific vacuum rates sorted increasingly, same force and error caps | [Mode-dependent loss](mode_dependent_loss.md) |
+| Finite Fourier-envelope bandwidth floor and sufficient schedule | Common-rate assumptions with a bound on in-interval paid force tones | [Noisy matching, Section 3](noisy_matching.md#3-finite-fourier-envelope-bandwidth) |
 | Mode-independent global loss-duration constraint | Actual matching channel, exposure floor, bounded physical force | [Hardware resources, Section 8](hardware_resources.md#8-a-global-accuracy-constraint-from-vacuum-loss) |
 
 Here $`w_r=\lceil r/(4m)\rceil`$. Exact matching optimality for $`K>4m`$ is bounded by finite lower and upper estimates, not solved in closed form. The noisy duration theorem optimizes the complete spin channel in scaling order. The scalar frontier prices drive fluence and exposure for a specified matrix. The unitary and actual noisy-channel accuracy thresholds have different proofs and must remain separate.

@@ -14,6 +14,8 @@ T_\epsilon(K,m,g,\kappa)
 
 The constants are uniform over the displayed error range. The second term comes from the bath record of the entire gate layer. Adding modes reduces the first term. An explicit construction attains the joint scaling and its bath records factor across pairs.
 
+For independent unequal rates, see the [mode-dependent duration law](mode_dependent_loss.md). Its converse prices each mode separately, and its construction uses these same closed paths with mode-specific damping compensation.
+
 ## 1. Converse
 
 The [direct noisy phase converse](gate_layer_bounds.md#10-direct-converse-for-the-vacuum-lossy-channel) applies to the actual Schur channel with its general imaginary bath Gram term. For $`\epsilon\le1/4`$ its parameter $`\eta=4\arcsin(2\epsilon)/\pi`$ is at most $`2/3`$. The uniform duration lower bound from that argument therefore gives the first term, with an absolute constant, under the cap $`g`$.

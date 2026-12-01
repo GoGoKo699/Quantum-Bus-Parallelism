@@ -11,6 +11,7 @@ import json
 from pathlib import Path
 
 import check_damped_channel
+import check_mode_dependent_loss
 import check_noisy_matching
 import check_resources
 import check_spectral_frontier
@@ -24,6 +25,7 @@ def supplemental_checks(regenerate_figure=True):
     channel, third = check_damped_channel.run_checks()
     examples, fourth = resource_examples.run_checks(regenerate_figure)
     matching, fifth = check_noisy_matching.run_checks()
+    mode_dependent_loss, sixth = check_mode_dependent_loss.run_checks()
     summary = {
         'schema_version': 1, 'status': 'pass',
         **resources,
@@ -31,9 +33,10 @@ def supplemental_checks(regenerate_figure=True):
         'damped_channel': channel,
         'resource_examples': examples,
         'noisy_matching': matching,
+        'mode_dependent_loss': mode_dependent_loss,
         'scope': 'Finite construction, convention, and formula checks; analytical proofs remain necessary.',
     }
-    return summary, {**first, **second, **third, **fourth, **fifth}
+    return summary, {**first, **second, **third, **fourth, **fifth, **sixth}
 
 
 def main():

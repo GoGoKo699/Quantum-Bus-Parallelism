@@ -343,6 +343,8 @@ The converse-and-construction route through M26 concerns the lossless unitary mo
 
 For the vacuum-loss continuation, interpret $`X`$ as integrated mean occupation and distinguish it from maximum branch occupation. Explain why preserving the same closed path requires $`u=\dot D+\kappa D/2`$ and changes paid fluence to $`\mathcal E=E_{\rm path}+\kappa^2X/4`$. Recognize that the exact reduced channel retains both the real and imaginary parts of $`\int D^\dagger D\,dt`$, so exposure alone does not specify gate error.
 
+With unequal rates, compute both the compensating force cost and the emitted record for each mode. Trace how a fixed reference spin string keeps the rate-weighted imaginary Gram phase linear during phase extraction. See the [unequal-rate channel](../science/mode_dependent_loss.md#2-paid-force-and-the-complete-channel).
+
 **Dependencies and story role:** Uses M02, M06, and M23–M25. It connects the ideal closed-loop construction to the physical demands of its intermediate motion.
 
 **Conceptual connection:** Geometric phase accumulation and endpoint disentanglement coexist with finite excitation and noise exposure during the gate.
@@ -356,6 +358,8 @@ For the vacuum-loss continuation, interpret $`X`$ as integrated mean occupation 
 **Understanding target:** Connect physical actuator amplitudes, participation factors, rotating-frame conventions, and the total per-qubit force norm. Explain why a lower bound survives further actuator restrictions, while attaining the ideal upper bound requires the stated quadratures, bandwidth, and mode access; identify when growing normal-mode count changes the scaling regime.
 
 Under the specified vacuum-loss model, explain how orthogonal three-tone paths close the bus and attain the global duration bound at a checked peak force. Compute the available Fourier-envelope bandwidth required by the resulting duration, and distinguish it from the spectrum of a time-limited drive. Identify preparation, occupation, and data-memory costs that require additional device assumptions.
+
+For a clean mode group and a lossy mode group, compare the geometric duration saved by using the second group with the increased loss penalty. Work through the [two-population example](HAEFFNER_BRIDGE.md#8-which-damped-modes-can-speed-up-the-layer) and [mode-dependent attainment](../science/mode_dependent_loss.md#5-attaining-pulses-and-architecture-examples).
 
 **Dependencies and story role:** Combines M03, M04, M09, and M24–M27 into a consistent device-level interpretation.
 
@@ -371,6 +375,8 @@ Under the specified vacuum-loss model, explain how orthogonal three-tone paths c
 
 Apply the same distinction to the established loss mechanism and the project's exact fixed-matrix force–exposure frontier. Separate numerical checks of the damped channel, frontier and smooth noisy matching from proofs of the universal converse, optimal duration order and construction's exact error formula.
 
+Identify what the [mode-dependent comparison](../references/related_work.md#7-mode-dependent-loss-and-layer-duration) inherits from mode-specific noise calculations and which inference requires the new converse over arbitrary drives.
+
 **Dependencies and story role:** Uses M12 and M15–M28. It places the complete result in its mathematical and physical context before the final synthesis.
 
 **Conceptual connection:** Attribution and reproducibility clarify the content and limits of the architectural claim, including why an existing parallel-gate demonstration is compatible with the new converse.
@@ -384,6 +390,8 @@ Apply the same distinction to the established loss mechanism and the project's e
 **Understanding target:** Give a connected account from conditional geometric phases through spectral capacity, physical gate equivalence, and fixed-error robustness to the laws $`\mathcal A_\epsilon=\Theta_\epsilon(K+K^2/m)`$ and $`T_\epsilon=\Theta_\epsilon(\sqrt{1+K/m}/g)`$ for fixed $`0\le\epsilon<1/\sqrt2`$. Explain their assumptions, why collective connectivity alone does not determine independent-pair throughput, and how bandwidth, excitation, and device controls qualify the achievable construction.
 
 For the actual vacuum-loss channel, explain why the bath record enforces the additional duration term $`\kappa K/(g^2\epsilon)`$, and how the smooth pulse construction attains the joint law for $`0<\epsilon\le1/4`$. Relate the separate fixed-matrix force–exposure frontier to the physical cost of reducing exposure. Identify the bandwidth, preparation and memory conditions that matter when applying the scaling.
+
+Derive why the unequal-rate duration law depends on the number of available modes below a time- and accuracy-dependent loss threshold. Connect the [priced area spectrum](../science/mode_dependent_loss.md#3-a-spectral-cost-for-an-arbitrary-mix-of-modes), sorted-direction counting, and low-loss pulse schedule.
 
 **Dependencies and story role:** Integrates both phases, especially M12, M21, M24, and M26–M29. It closes the map with the scientific meaning of the whole argument and its stated domain.
 

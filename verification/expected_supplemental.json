@@ -167,5 +167,12 @@
   "noisy_matching": {
     "schedules": 192,
     "channel_cases": 6
+  },
+  "mode_dependent_loss": {
+    "slot_count_cases": 128,
+    "area_spectrum_modes": 3,
+    "mixed_rate_schedules": 48,
+    "integrated_pulse_channels": 2,
+    "two_population_and_unused_mode_checks": true
   }
 }
