@@ -60,8 +60,10 @@ Y\le-\tfrac12\log(1-2\epsilon)\le2\epsilon.
 Next fix one reference string $`z'`$. In the coherence phase relative to the target, $`z'^{\mathsf T}Jz`$ is linear in $`z`$. This is exactly the condition used by the [noisy Boolean phase extraction](gate_layer_bounds.md#10-direct-converse-for-the-vacuum-lossy-channel). Its disk, unwrapping and Parseval arguments therefore apply to the mode-weighted Gram matrix. With one member of every pair on each side of the cross block $`C=A_{\mathsf A\mathsf B}`$, they give
 
 ```math
-C=L+R,\qquad L=c(I+2M),\quad M\in\mathbb Z^{K\times K},\quad c=\pi/8,\qquad
-\|R\|_F\le\delta/2,\quad \delta=\arcsin(2\epsilon)\le\pi/6.
+\begin{aligned}
+C&=L+R,\qquad L=c(I+2M),\quad M\in\mathbb Z^{K\times K},\quad c=\pi/8,\\
+\|R\|_F&\le\delta/2,\qquad \delta=\arcsin(2\epsilon)\le\pi/6.
+\end{aligned}
 ```
 
 The determinant of $`I+2M`$ is odd, so $`\lvert\det L\rvert\ge c^K`$ even for strongly ill-conditioned phase representatives.
