@@ -53,10 +53,10 @@ C&=\tfrac\pi8(I+2M)+E,\quad M\in\mathbb Z^{K\times K},\\
 
 Here $`X_\ell`$ is the time integral of the sum of squared displacement coefficients in mode $`\ell`$. Every matched diagonal therefore has magnitude at least $`a=\pi/24`$, regardless of which equivalent phase representatives contribute. The [area spectrum bound](mode_dependent_loss.md#4-from-the-spectrum-to-low-loss-mode-counts) gives $`gT\gtrsim1`$ and $`K\lesssim g^2T^2`$ times the number of rates below $`c_0 g^2T\epsilon/K`$ for a universal constant $`c_0`$.
 
-Choose $`C_0\ge c_0`$ large enough that $`1/\sqrt{C_0}\le a/2`$. Split the modes into $`L`$ with rates at most $`\kappa_*=C_0g^2T\epsilon/K`$ and the remaining modes $`H`$. The exposure bound gives $`X_H=\sum_{\ell\in H} X_\ell\le 2\epsilon/\kappa_*`$. For any subset $`S`$ of modes, let $`C_{ii}^{S}`$ be its contribution to the matched phase entry, and use subscripts $`j,S`$ for the projected columns of $`D`$ and $`u`$. Endpoint closure makes the area symmetric by integration by parts. Substituting $`\dot D=u-\operatorname{diag}(\kappa_\ell)D/2`$ into its two orientations gives
+Choose $`C_0\ge c_0`$ large enough that $`1/\sqrt{C_0}\le a/2`$. Split the modes into $`L`$ with rates at most $`\kappa_*=C_0g^2T\epsilon/K`$ and the remaining modes $`H`$. The exposure bound gives $`X_H=\sum_{\ell\in H} X_\ell\le 2\epsilon/\kappa_*`$. For any subset $`S`$ of modes, let $`C_{ii}^{S}`$ be its contribution to the matched phase entry, and use subscripts $`j,S`$ for the projected columns of $`D`$ and $`u`$. Endpoint closure makes the area symmetric by integration by parts. Substituting $`\dot D=u-\mathrm{diag}(\kappa_\ell)D/2`$ into its two orientations gives
 
 ```math
-C_{ii}^S=\frac12\operatorname{Im}\int_0^T
+C_{ii}^S=\frac12\mathrm{Im}\int_0^T
 (D_{A_i,S}^{\dagger}u_{B_i,S}+D_{B_i,S}^{\dagger}u_{A_i,S})\,dt .
 ```
 
