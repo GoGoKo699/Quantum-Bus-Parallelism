@@ -12,6 +12,7 @@ from pathlib import Path
 
 import check_damped_channel
 import check_mode_dependent_loss
+import check_peak_occupation
 import check_noisy_matching
 import check_resources
 import check_spectral_frontier
@@ -26,6 +27,7 @@ def supplemental_checks(regenerate_figure=True):
     examples, fourth = resource_examples.run_checks(regenerate_figure)
     matching, fifth = check_noisy_matching.run_checks()
     mode_dependent_loss, sixth = check_mode_dependent_loss.run_checks()
+    occupation, seventh = check_peak_occupation.run_checks()
     summary = {
         'schema_version': 1, 'status': 'pass',
         **resources,
@@ -34,9 +36,10 @@ def supplemental_checks(regenerate_figure=True):
         'resource_examples': examples,
         'noisy_matching': matching,
         'mode_dependent_loss': mode_dependent_loss,
+        'peak_occupation': occupation,
         'scope': 'Finite construction, convention, and formula checks; analytical proofs remain necessary.',
     }
-    return summary, {**first, **second, **third, **fourth, **fifth, **sixth}
+    return summary, {**first, **second, **third, **fourth, **fifth, **sixth, **seventh}
 
 
 def main():

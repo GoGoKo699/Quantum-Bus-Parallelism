@@ -301,7 +301,7 @@ More modes improve ideal parallelism, while a low-error design must also pay to 
 
 Vacuum preparation is an additional hypothesis of the loss model; its preparation time is outside $`T`$. Exact closed layers leave no residual displacement to reset, while the emitted bath record remains. Implementing or tracking local corrections likewise has device-dependent timing and errors outside the force fluence.
 
-The collective excursion bound (H8), summed over modes at full filling $`K=4mL`$, gives $`\max_{z,t}\sum_\ell|\beta_{\ell,z}(t)|^2\le64mL=16K`$. Thus the construction allows occupation to grow. Neither the coefficient-force budget nor the exposure trace ensures a constant maximum-branch occupation.
+The collective excursion bound (H8), summed over modes at full filling $`K=4mL`$, gives $`\max_{z,t}\sum_\ell|\beta_{\ell,z}(t)|^2\le64mL=16K`$. Thus the construction allows occupation to grow. Neither the coefficient-force budget nor the exposure trace ensures a constant maximum-branch occupation. The [peak-occupation theorem](peak_occupation.md) instead imposes a total cap on every spin branch and proves the duration required to meet it. Its averaged-cap comparison quantifies the cost of controlling rare spin strings.
 
 A specified memory model makes another duration price explicit. If each of the $`2K`$ qubits has independent Poisson $`Z`$ errors at rate $`\gamma`$, its idle-only entanglement infidelity over duration $`T`$ is exactly
 

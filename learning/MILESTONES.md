@@ -367,6 +367,8 @@ For a clean mode group and a lossy mode group, compare the geometric duration sa
 
 **Source pointers:** Anchor [§2.2][hrb22] and [§2.6.1][hrb261]; project [hardware resources §§1–2](../science/hardware_resources.md#1-converting-a-laboratory-coupling-to-the-force-norm), [§5, parameterized resonator example](../science/hardware_resources.md#5-a-parameterized-single-resonator-example), [§6, changes of frame](../science/hardware_resources.md#6-changes-of-frame-and-resources-outside-the-model), [§8, global loss-duration constraint](../science/hardware_resources.md#8-a-global-accuracy-constraint-from-vacuum-loss), [§10, damped pulse with a peak-force cap](../science/hardware_resources.md#10-a-damped-matching-with-an-actual-peak-force-cap), [noisy matching §§2–3](../science/noisy_matching.md#2-a-smooth-closed-construction), and [§11, preparation and memory](../science/hardware_resources.md#11-preparation-occupation-and-data-memory); [bridge](HAEFFNER_BRIDGE.md).
 
+Use [bridge §9](HAEFFNER_BRIDGE.md#9-which-spin-input-sets-the-largest-excursion) to compute the maximum-branch and uniform-average occupations of the five-pair example. Identify which time and spin signs attain the larger value.
+
 ### M29 — The contribution and the evidence supporting it
 
 **Central question:** Which conclusion follows from each kind of scientific evidence in the repository?
@@ -390,6 +392,8 @@ Identify what the [mode-dependent comparison](../references/related_work.md#7-mo
 **Understanding target:** Give a connected account from conditional geometric phases through spectral capacity, physical gate equivalence, and fixed-error robustness to the laws $`\mathcal A_\epsilon=\Theta_\epsilon(K+K^2/m)`$ and $`T_\epsilon=\Theta_\epsilon(\sqrt{1+K/m}/g)`$ for fixed $`0\le\epsilon<1/\sqrt2`$. Explain their assumptions, why collective connectivity alone does not determine independent-pair throughput, and how bandwidth, excitation, and device controls qualify the achievable construction.
 
 For the actual vacuum-loss channel, explain why the bath record enforces the additional duration term $`\kappa K/(g^2\epsilon)`$, and how the smooth pulse construction attains the joint law for $`0<\epsilon\le1/4`$. Relate the separate fixed-matrix force–exposure frontier to the physical cost of reducing exposure. Identify the bandwidth, preparation and memory conditions that matter when applying the scaling.
+
+Explain why a cap on the largest total occupied displacement adds a mode-count-dependent term to the duration, and recover the single-clean-mode gap between worst-branch and uniform-average occupation using the [occupation theorem](../science/peak_occupation.md).
 
 Derive why the unequal-rate duration law depends on the number of available modes below a time- and accuracy-dependent loss threshold. Connect the [priced area spectrum](../science/mode_dependent_loss.md#3-a-spectral-cost-for-an-arbitrary-mix-of-modes), sorted-direction counting, and low-loss pulse schedule.
 
