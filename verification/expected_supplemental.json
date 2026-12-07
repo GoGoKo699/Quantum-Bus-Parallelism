@@ -163,6 +163,22 @@
       "table": "Damped, compensated circular pulses satisfying the individual force cap; error entries are rigorous lower bounds."
     }
   },
+  "peak_occupation": {
+    "enumerated_schedules": 8,
+    "time_samples_per_schedule": 33,
+    "largest_spin_string_count": 1024,
+    "crossover_sizes": [
+      16,
+      81,
+      256
+    ],
+    "mixed_mode_phase_and_projection_checked": true,
+    "five_pair_example": [
+      0.199486,
+      0.038504,
+      0.053603
+    ]
+  },
   "scope": "Finite construction, convention, and formula checks; analytical proofs remain necessary.",
   "noisy_matching": {
     "schedules": 192,
